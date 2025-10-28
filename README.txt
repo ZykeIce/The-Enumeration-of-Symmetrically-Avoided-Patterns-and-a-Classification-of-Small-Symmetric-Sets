@@ -26,6 +26,10 @@ Step 4 : Grouping by A_n(Pi) at n = 9
 
  - grouping_form.cpp do the same thing, but it also decode the permutation data, and give a representative of each group.
 
+Step 5 : print out the symmetrically avoided sets
+ - This is done by taking the exclusion of in12.inp and lm9.inp 
+ - to_set.cpp (input the concatenated file) should decode them and print
+
 
 Note : 
 The implementations have clear explanations.
