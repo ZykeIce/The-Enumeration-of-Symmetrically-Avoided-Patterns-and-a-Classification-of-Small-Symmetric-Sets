@@ -4,11 +4,11 @@ Here are the steps to run them:
 
 Step 1 : Filtering non symmetric of A_n(Pi) up to 12
  - Go to Filtering non-symmetry/n_4.cpp, this is the n = 4 symmetry. it will output in4.inp
- - Go to n_up_to_12.cpp and change n variable to 5 and the 2 freopen lines. it should input in4.inp and output 4.inp
+ - Go to n_up_to_12.cpp and change n variable to 5 and the 2 freopen lines. it should input in4.inp and output in5.inp
  - repeat for n up to 12 (it can take a whole day of computing at n = 12). By the end you should have in12.inp
  
 Step 2 : Computation 4.14
- - set n = 4 in 4.14.cpp, it should input in12.inp and output lm4 (change the freopen lines) 
+ - set n = 4 in 4.14.cpp, it should input in12.inp and output lm4.inp (change the freopen lines) 
  - set n from 5 to 9 (10 if you wish) and change the input/output files. By the end you should have lm9.inp (or more)
 
 Step 3 : Reverse - Complement grouping
